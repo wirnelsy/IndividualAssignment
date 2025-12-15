@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elsy's Portfolio | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="nav-toggle" id="nav-toggle">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        
+        <a href="biodata.html" class="header-profile-link">
+            <img src="assets/elsy4.jpg" alt="Elsy's Picture" class="header-profile-pic">
+        </a>
+
+        <nav class="dropdown-menu" id="dropdown-menu">
+            <a href="index.html">Homepage</a>
+            <a href="biodata.html">Biodata</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="video.html">Video</a>
+            <a href="comments.html">Comments</a>
+        </nav>
+
+        <nav class="full-nav">
+            <a href="index.html">Homepage</a>
+            <a href="biodata.html">Biodata</a>
+            <a href="portfolio.html" class="active">Portfolio</a>
+            <a href="video.html">Video</a>
+            <a href="comments.html">Comments</a>
+        </nav>
+    </header>
+
+    <main class="portfolio-content">
+        <h2 class="section-title slide-in-left">🎨 My Creative Portfolio</h2>
+		
+		<section class="featured-video-hero roll-in-animation">
+			<h3>My Multimedia Showcase Reel</h3>
+				<div class="video-frame-style">
+				<iframe 
+					class="portfolio-video-player" 
+					src="https://www.youtube.com/embed/jTmLAS_Cqrs?rel=0" 
+					frameborder="0" 
+					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+					allowfullscreen>
+				</iframe>
+				</div>
+		</section>
+		
+<section class="software-list">
+    </section>
+
+        <section class="software-list">
+			<h3 class="pop-in">Software Proficiency</h3>
+			<div class="software-grid">
+        
+			<a href="https://www.blender.org/" target="_blank" class="software-item pulse-animation" data-software="3D Modeling/Rendering">Blender</a>
+			<a href="https://www.adobe.com/products/photoshop.html" target="_blank" class="software-item pulse-animation" data-software="Image Editing/Manipulation">Adobe Photoshop</a>
+			<a href="http://www.codeblocks.org/" target="_blank" class="software-item pulse-animation" data-software="C/C++ Programming IDE">CodeBlocks</a>
+			<a href="https://www.adobe.com/products/dreamweaver.html" target="_blank" class="software-item pulse-animation" data-software="Web Design IDE">Adobe Dreamweaver</a>
+			<a href="https://www.adobe.com/products/premiere.html" target="_blank" class="software-item pulse-animation" data-software="Video Editing/Production">Adobe Premiere</a>
+			<a href="https://code.visualstudio.com/" target="_blank" class="software-item pulse-animation" data-software="Code Editor">Visual Studio Code</a>
+			<a href="https://www.alice.org/" target="_blank" class="software-item pulse-animation" data-software="Code Editor">Alice Programming</a>
+        
+    </div>
+</section>
+        
+        <section class="portfolio-grid">
+            <h3 class="slide-in-right">Featured Projects</h3>
+            <div class="project-item zoom-in-animation" onclick="openModal('assets/photoshop.jpg', 'Project 1: Photoshop Design')">
+                <img src="assets/photoshop.jpg" alt="Project 1 Thumbnail">
+                <div class="overlay">Photoshop Design</div>
+            </div>
+            <div class="project-item zoom-in-animation" onclick="openModal('assets/blender.jpg', 'Project 2: Blender Project')">
+                <img src="assets/blender.jpg" alt="Project 2 Thumbnail">
+                <div class="overlay">Blender Project</div>
+            </div>
+            <div class="project-item zoom-in-animation" onclick="openModal('assets/animate.jpg', 'Project 3: First Animate Project')">
+                <img src="assets/animate.jpg" alt="Project 3 Thumbnail">
+                <div class="overlay">First Animate Tutorial</div>
+            </div>
+        </section>
+		
+		<br>
+		<h2 class="section-title slide-in-left">Project Breakdown: My Approach</h2>
+        <section class="project-details-container">
+            <div class="detail-card flip-in-animation">
+                <h4>Project 1: Photoshop Poster Design</h4>
+                <p><strong>Project Name:</strong> ECHOES OF THE UNKNOWN</p>
+				<p><strong>Course:</strong> Multimedia Design</p>
+                <p><strong>Summary</strong> This project was a hands-on assignment in Adobe Photoshop focused on creating a surreal photo (composite landscape). It required merging several disparate images including natural landscapes, architecture, and science fiction elements into a single, believable, yet imaginative scene. The final product is titled "ECHOES OF THE UNKNOWN"</p>
+            </div>
+            <div class="detail-card flip-in-animation delay-1">
+                <h4>Project 2: Blender 3D Model</h4>
+                <p><strong>Project Name:</strong> Little Fur Friends</p>
+                <p><strong>Course:</strong> Animation</p>
+                <p><strong>Summary:</strong> This was a collaborative group assignment from an animation course focused on producing a short, engaging animated narrative centered around pets. The core objective was the practical application of fundamental animation techniques and demonstrating proficiency in the full production pipeline, from conceptual design to final rendering.</p>
+            </div>
+			
+			<div class="detail-card flip-in-animation delay-1">
+                <h4>Project 3: First Animate Tutorial</h4>
+                <p><strong>Project Name:</strong>First Animate</p>
+                <p><strong>Course:</strong> Web Programming</p>
+                <p><strong>Summary:</strong>This project involved learning the fundamentals of Adobe Animate with a specific focus on preparing content for web deployment. The primary objective was to understand how a visual design tool interfaces with web technologies, using the HTML5 Canvas output feature. This provided practical experience in producing animated, interactive web elements without relying solely on standard front-end code.</p>
+            </div>
+            </section>
+
+        <div id="portfolioModal" class="modal">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img class="modal-content" id="modalImage">
+            <div id="caption"></div>
+        </div>
+    </main>
+
+    <div id="toast-notification" class="toast-notification"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

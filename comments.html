@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elsy's Portfolio | Guestbook</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://code.createjs.com/1.0.0/createjs.min.js"></script>
+    <script src="make it beautiful.js"></script>
+</head>
+<body onload="init();">
+    <header class="main-header">
+        <div class="nav-toggle" id="nav-toggle">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        
+        <a href="biodata.html" class="header-profile-link">
+            <img src="assets/elsy4.jpg" alt="Elsy's Picture" class="header-profile-pic">
+        </a>
+
+        <nav class="dropdown-menu" id="dropdown-menu">
+            <a href="index.html">Homepage</a>
+            <a href="biodata.html">Biodata</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="video.html">Video</a>
+            <a href="comments.html">Comments</a>
+        </nav>
+
+        <nav class="full-nav">
+            <a href="index.html">Homepage</a>
+            <a href="biodata.html">Biodata</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="video.html">Video</a>
+            <a href="comments.html" class="active">Comments</a>
+        </nav>
+    </header>
+
+    <main class="comments-content">
+        <h2 class="section-title slide-in-left">💬 Guestbook & Feedback</h2>
+
+        <div class="contact-form-layout">
+            <section class="comment-form-container">
+                <h3 class="pop-in">Leave a Professional Note</h3>
+                
+                <form class="comment-form roll-in-animation" id="guestbook-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required minlength="3" placeholder="e.g., Jane Doe or Recruiter Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" 
+                            required 
+                            pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                            title="Please enter a valid email address (e.g., name@company.com)"
+                            placeholder="e.g., example@company.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="comment">Your Comment/Feedback</label>
+                        <textarea id="comment" name="comment" rows="5" required minlength="10" placeholder="e.g., 'Your use of graphic design principles is excellent...'"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn hover-grow">Submit Comment</button>
+                </form>
+            </section>
+            
+            <section class="my-details-card fade-in-up">
+                <h3>Contact Information</h3>
+                <p><strong>Name:</strong> Elsy</p>
+                <p><strong>Status:</strong> Multimedia Technology Student at UMSKAL</p>
+                <p><strong>Contact Email:</strong> wirnelsyywinol@gmail.com </p>
+                <p><strong>Contact Number:</strong> 011-16101216 </p>
+                <center><p>Thank you for reviewing my work!</p></center>
+                
+                <section class="gif-showcase" style="text-align: center; margin-top: 15px;">
+                    <img src="assets/beautiful.gif" alt="Animated loop" style="max-width: 200px; height: auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                </section>
+                </section>
+        </div>
+        
+        <section class="animate-section">
+            <div id="animation_container" style="background-color:rgba(252, 252, 245, 1.00); width:100%; max-width:1024px; height:auto; margin: 0 auto; ">
+                <div id="dom_overlay_container" style="pointer-events:none; overflow:hidden; width:100%; height:100%; position: absolute; left: 0px; top: 0px; display: block;">
+                </div>
+            </div>
+        </section>
+
+        <section class="existing-comments">
+            <h3 class="slide-in-right">What Others Are Saying</h3>
+            <div class="comment-bubble fade-in-up delay-1">
+                <p class="comment-text">"A clever person solves a problem. A wise person avoids it."</p>
+                <p class="comment-author">- Albert Einstein</p>
+            </div>
+            <div class="comment-bubble fade-in-up delay-2">
+                <p class="comment-text">"It's all talk until the code runs."</p>
+                <p class="comment-author">— Ward Cunningham</p>
+            </div>
+        </section>
+    </main>
+
+    <div id="toast-notification" class="toast-notification"></div>
+
+    <script src="js/script.js"></script> 
+</body>
+</html>
